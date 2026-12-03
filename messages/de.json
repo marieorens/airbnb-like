@@ -31,7 +31,8 @@
     },
     "verifyAccount": "Mein Konto verifizieren",
     "currency": "Währung der Preise",
-    "currencyListing": "Währung ¤"
+    "currencyListing": "Währung ¤",
+    "privacy": "Datenschutz"
   },
   "common": {
     "close": "Schließen",
@@ -471,7 +472,10 @@
       "citiesWithListings": "Städte mit Inseraten",
       "otherCities": "Weitere Städte",
       "citiesLoading": "Städte werden geladen…",
-      "cityCount": "{count, plural, one {# Inserat} other {# Inserate}}"
+      "cityCount": "{count, plural, one {# Inserat} other {# Inserate}}",
+      "country": "Land",
+      "allCountries": "Alle Länder",
+      "chooseCountryFirst": "Wählen Sie zuerst ein Land"
     },
     "alternatives": {
       "title": "Keine exakten Ergebnisse für Ihre Suche",
@@ -811,5 +815,143 @@
       "wrong_document": "Ein Dokument ist nicht das angeforderte.",
       "company_mismatch": "Die Unterlagen passen nicht zur angegebenen Agentur."
     }
+  },
+  "privacy": {
+    "metaTitle": "Datenschutzerklärung — VacationHub",
+    "title": "Datenschutzerklärung",
+    "updated": "Zuletzt aktualisiert: 3. Dezember 2026",
+    "intro": "Diese Erklärung beschreibt, welche personenbezogenen Daten VacationHub erhebt, warum, an wen sie weitergegeben werden und wie Sie Ihre Rechte ausüben. Sie gilt für die Website und die mobilen Apps von VacationHub.",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "Wer wir sind",
+        "paragraphs": [
+          "VacationHub wird von LUZTICLAB herausgegeben, dem Verantwortlichen für die Verarbeitung Ihrer Daten.",
+          "Bei Fragen zu Ihren Daten: luzticlab@gmail.com."
+        ],
+        "items": []
+      },
+      {
+        "id": "data",
+        "title": "Welche Daten wir erheben",
+        "paragraphs": [],
+        "items": [
+          "Konto: E-Mail-Adresse, Passwort (von unserem Authentifizierungsanbieter verwaltet, nie im Klartext gespeichert), Name, Kontotyp (Privatperson oder Agentur) und Name der Agentur. Bei der Anmeldung mit Google: Ihr Google-Name, Ihre E-Mail-Adresse und Ihr Foto.",
+          "Profil: Telefon, WhatsApp-Nummer, Wohnsitzland und -stadt, Herkunftsland, Kontoziele, bevorzugter Kontaktweg, Vorstellung, Foto, bevorzugte Sprache und Währung.",
+          "Kontoverifizierung: Personalausweis oder Reisepass; bei einer Agentur RCCM, IFU und Ausweis des Geschäftsführers. Diese Dokumente liegen in einem privaten Bereich und werden nur von unserem Moderationsteam eingesehen.",
+          "Inserate: Titel, Beschreibung, Fotos, 360°-Panoramen, Preis, Adresse und Position auf der Karte.",
+          "Buchungen und Zahlungen: Daten, Anzahl der Nächte, Beträge und Status. Karten- oder Mobile-Money-Daten geben Sie direkt bei Stripe oder Kkiapay ein: Wir sehen und speichern sie nicht.",
+          "Nachrichten: die Nachrichten, die Sie mit anderen Mitgliedern austauschen.",
+          "Favoriten und Einstellungen: gespeicherte Inserate, Design, Sprache und Währung.",
+          "Reichweitenmessung: nur auf der Website erfasst Google Analytics aufgerufene Seiten, Gerätetyp und eine IP-Adresse. Die mobile App enthält weder Reichweitenmessung noch Werbung."
+        ]
+      },
+      {
+        "id": "permissions",
+        "title": "Berechtigungen der App",
+        "paragraphs": [],
+        "items": [
+          "Standort: nur verwendet, wenn Sie es anfordern, etwa mit „Meinen Standort verwenden“, um eine Immobilie auf der Karte zu platzieren. Nie im Hintergrund. Ihre Position wird nur als Standort der von Ihnen veröffentlichten Immobilie gespeichert.",
+          "Fotos und Kamera: nur für die Bilder, die Sie senden möchten (Inseratsfotos, Profilfoto, Verifizierungsdokumente)."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "Wofür wir sie verwenden",
+        "paragraphs": [],
+        "items": [
+          "Bereitstellung des Dienstes: Ihr Konto erstellen, Ihre Inserate veröffentlichen, Ihre Buchungen und Nachrichten verwalten (Vertragserfüllung).",
+          "Konten verifizieren und Betrug vor jeder Veröffentlichung verhindern (berechtigtes Interesse und Sicherheit der Mitglieder).",
+          "Zahlungen abwickeln und die Buchhaltung führen (Vertragserfüllung und gesetzliche Pflichten).",
+          "Ihnen kontobezogene E-Mails senden: Bestätigungscode, neue Nachricht, Entscheidung zur Verifizierung.",
+          "Titel und Beschreibungen von Inseraten automatisch in die Sprachen der Website übersetzen.",
+          "Die Nutzung der Website messen, um sie zu verbessern (berechtigtes Interesse)."
+        ]
+      },
+      {
+        "id": "public",
+        "title": "Was andere Mitglieder sehen",
+        "paragraphs": [
+          "Ihre veröffentlichten Inserate (Titel, Beschreibung, Fotos, Preis, Stadt und Land) und Ihr öffentliches Profil: Name, Foto, Kontotyp, Name der Agentur und Abzeichen „verifiziert“.",
+          "Ihr Telefon, Ihre E-Mail-Adresse und Ihre Dokumente werden nie angezeigt. Bei einem Aufenthalt wird nur ein Bereich von etwa 500 m gezeigt; die genaue Adresse erhalten nur Gäste mit bestätigter Buchung."
+        ],
+        "items": []
+      },
+      {
+        "id": "processors",
+        "title": "Unsere Dienstleister",
+        "paragraphs": [
+          "Wir verkaufen Ihre Daten nicht und nutzen sie nicht für Werbung. Sie werden ausschließlich in unserem Auftrag verarbeitet von:"
+        ],
+        "items": [
+          "Supabase: Datenbank, Authentifizierung und Dateispeicher.",
+          "Vercel: Hosting der Website.",
+          "Stripe und Kkiapay: Zahlungen.",
+          "Google: Anmeldung mit Google, Versand der E-Mails (Gmail) und Reichweitenmessung der Website (Google Analytics).",
+          "DeepL: Übersetzung von Titel und Beschreibung der Inserate.",
+          "OpenStreetMap, Apple und Google: Anzeige der Karten und Umwandlung einer Position in eine Adresse."
+        ]
+      },
+      {
+        "id": "transfers",
+        "title": "Übermittlungen außerhalb Ihres Landes",
+        "paragraphs": [
+          "Einige dieser Dienstleister befinden sich außerhalb Ihres Landes oder der Europäischen Union. Die Übermittlungen sind durch deren vertragliche Zusagen abgesichert, insbesondere durch die Standardvertragsklauseln der Europäischen Kommission."
+        ],
+        "items": []
+      },
+      {
+        "id": "retention",
+        "title": "Speicherdauer",
+        "paragraphs": [],
+        "items": [
+          "Konto, Profil, Inserate, Favoriten und Nachrichten: solange Ihr Konto besteht.",
+          "Verifizierungsdokumente: 90 Tage nach der Moderationsentscheidung gelöscht.",
+          "Buchungen und Zahlungen: so lange aufbewahrt, wie es buchhalterische und gesetzliche Pflichten verlangen, auch nach Löschung des Kontos."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Ihre Rechte",
+        "paragraphs": [
+          "Sie können Ihre Daten einsehen, berichtigen und löschen, eine Kopie anfordern, einer Verarbeitung widersprechen oder deren Einschränkung verlangen. Die meisten Angaben ändern Sie direkt in Ihrem Profil.",
+          "Für alle anderen Anliegen schreiben Sie an luzticlab@gmail.com. Wir antworten innerhalb von 30 Tagen. Sie können sich auch an die Datenschutzbehörde Ihres Landes wenden."
+        ],
+        "items": []
+      },
+      {
+        "id": "delete-account",
+        "title": "Ihr Konto löschen",
+        "paragraphs": [
+          "Sie können Ihr Konto jederzeit in der App (Tab Profil) oder auf der Website (Menü Ihres Kontos) löschen oder an luzticlab@gmail.com schreiben.",
+          "Die Löschung entfernt Ihr Profil, Ihre Inserate, Fotos, Favoriten und Dokumente. Nur die gesetzlich vorgeschriebenen Buchungs- und Zahlungsdaten bleiben erhalten."
+        ],
+        "items": []
+      },
+      {
+        "id": "security",
+        "title": "Sicherheit",
+        "paragraphs": [
+          "Die Verbindungen sind verschlüsselt (HTTPS). Der Zugriff auf Daten wird durch Regeln direkt in der Datenbank beschränkt: Jedes Mitglied liest nur, was es betrifft. Verifizierungsdokumente liegen in einem privaten Bereich."
+        ],
+        "items": []
+      },
+      {
+        "id": "minors",
+        "title": "Mindestalter",
+        "paragraphs": [
+          "VacationHub ist Personen ab 18 Jahren vorbehalten."
+        ],
+        "items": []
+      },
+      {
+        "id": "changes",
+        "title": "Änderungen",
+        "paragraphs": [
+          "Wir können diese Erklärung aktualisieren. Das Datum der letzten Aktualisierung steht oben auf der Seite; über wesentliche Änderungen informieren wir Sie."
+        ],
+        "items": []
+      }
+    ]
   }
 }

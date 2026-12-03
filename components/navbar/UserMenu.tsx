@@ -116,6 +116,7 @@ const UserMenu: React.FC<UserMenuProps> = ({ user }) => {
                     <MenuItem label={nextStep.label} onClick={() => redirect(nextStep.href)} />
                   )}
                   <hr />
+                  <MenuItem label={t("privacy")} onClick={() => redirect("/privacy")} />
                   <MenuItem label={t("signOut")} onClick={handleSignOut} />
                 </>
               ) : (
@@ -127,6 +128,8 @@ const UserMenu: React.FC<UserMenuProps> = ({ user }) => {
                   <Modal.Trigger name="Inscription">
                     <MenuItem label={t("createAccount")} />
                   </Modal.Trigger>
+                  <hr />
+                  <MenuItem label={t("privacy")} onClick={() => redirect("/privacy")} />
                 </>
               )}
             </Menu.List>

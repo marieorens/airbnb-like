@@ -31,7 +31,8 @@
     },
     "verifyAccount": "Verificar a minha conta",
     "currency": "Moeda dos preços",
-    "currencyListing": "Moeda ¤"
+    "currencyListing": "Moeda ¤",
+    "privacy": "Privacidade"
   },
   "common": {
     "close": "Fechar",
@@ -471,7 +472,10 @@
       "citiesWithListings": "Cidades com imóveis",
       "otherCities": "Outras cidades",
       "citiesLoading": "A carregar as cidades…",
-      "cityCount": "{count, plural, one {# imóvel} other {# imóveis}}"
+      "cityCount": "{count, plural, one {# imóvel} other {# imóveis}}",
+      "country": "País",
+      "allCountries": "Todos os países",
+      "chooseCountryFirst": "Escolha primeiro um país"
     },
     "alternatives": {
       "title": "Nenhum resultado exato para a sua pesquisa",
@@ -811,5 +815,143 @@
       "wrong_document": "Um documento não é o pedido.",
       "company_mismatch": "Os documentos não correspondem à agência declarada."
     }
+  },
+  "privacy": {
+    "metaTitle": "Política de privacidade — VacationHub",
+    "title": "Política de privacidade",
+    "updated": "Última atualização: 3 de dezembro de 2026",
+    "intro": "Esta política explica que dados pessoais a VacationHub recolhe, porquê, com quem são partilhados e como exercer os seus direitos. Aplica-se ao site e às aplicações móveis da VacationHub.",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "Quem somos",
+        "paragraphs": [
+          "A VacationHub é editada pela LUZTICLAB, responsável pelo tratamento dos seus dados.",
+          "Para qualquer questão sobre os seus dados: luzticlab@gmail.com."
+        ],
+        "items": []
+      },
+      {
+        "id": "data",
+        "title": "Dados que recolhemos",
+        "paragraphs": [],
+        "items": [
+          "Conta: endereço de email, palavra-passe (gerida pelo nosso fornecedor de autenticação, nunca guardada em texto simples), nome, tipo de conta (particular ou agência) e nome da agência. Com o início de sessão Google: o seu nome, email e foto Google.",
+          "Perfil: telefone, número de WhatsApp, país e cidade de residência, país de origem, objetivos da conta, meio de contacto preferido, apresentação, foto, idioma e moeda preferidos.",
+          "Verificação da conta: documento de identidade ou passaporte; para uma agência, RCCM, IFU e documento de identidade do gerente. Estes documentos são guardados num espaço privado e só são consultados pela nossa equipa de moderação.",
+          "Anúncios: título, descrição, fotos, panoramas 360°, preço, morada e posição no mapa.",
+          "Reservas e pagamentos: datas, número de noites, montantes e estado. Os dados de cartão ou de dinheiro móvel são introduzidos diretamente na Stripe ou na Kkiapay: não os vemos nem os guardamos.",
+          "Mensagens: as mensagens que troca com outros membros.",
+          "Favoritos e preferências: anúncios guardados, tema, idioma e moeda.",
+          "Medição de audiência: apenas no site, o Google Analytics regista as páginas vistas, o tipo de dispositivo e um endereço IP. A aplicação móvel não contém ferramentas de medição de audiência nem publicidade."
+        ]
+      },
+      {
+        "id": "permissions",
+        "title": "Permissões da aplicação",
+        "paragraphs": [],
+        "items": [
+          "Localização: usada apenas quando a pede, por exemplo com «Usar a minha localização» para colocar um imóvel no mapa. Nunca em segundo plano. A sua posição só é guardada como localização do imóvel que publica.",
+          "Fotos e câmara: apenas para as imagens que decide enviar (fotos do anúncio, foto de perfil, documentos de verificação)."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "Para que os usamos",
+        "paragraphs": [],
+        "items": [
+          "Prestar o serviço: criar a sua conta, publicar os seus anúncios, gerir as suas reservas e mensagens (execução do contrato).",
+          "Verificar as contas e prevenir a fraude antes de qualquer publicação (interesse legítimo e segurança dos membros).",
+          "Cobrar os pagamentos e manter a contabilidade (execução do contrato e obrigações legais).",
+          "Enviar-lhe os emails relacionados com a sua conta: código de confirmação, nova mensagem, decisão de verificação.",
+          "Traduzir automaticamente os títulos e descrições dos anúncios para os idiomas do site.",
+          "Medir a audiência do site para o melhorar (interesse legítimo)."
+        ]
+      },
+      {
+        "id": "public",
+        "title": "O que os outros membros veem",
+        "paragraphs": [
+          "Os seus anúncios publicados (título, descrição, fotos, preço, cidade e país) e o seu perfil público: nome, foto, tipo de conta, nome da agência e selo «verificado».",
+          "O seu telefone, email e documentos nunca são mostrados. Para uma estadia, apenas é mostrada uma zona de cerca de 500 m; a morada exata só é comunicada aos viajantes com reserva confirmada."
+        ],
+        "items": []
+      },
+      {
+        "id": "processors",
+        "title": "Os nossos fornecedores",
+        "paragraphs": [
+          "Não vendemos os seus dados nem os usamos para publicidade. São tratados, apenas por nossa conta, por:"
+        ],
+        "items": [
+          "Supabase: base de dados, autenticação e armazenamento de ficheiros.",
+          "Vercel: alojamento do site.",
+          "Stripe e Kkiapay: pagamentos.",
+          "Google: início de sessão com Google, envio de emails (Gmail) e medição de audiência do site (Google Analytics).",
+          "DeepL: tradução do título e da descrição dos anúncios.",
+          "OpenStreetMap, Apple e Google: apresentação de mapas e conversão de uma posição em morada."
+        ]
+      },
+      {
+        "id": "transfers",
+        "title": "Transferências para fora do seu país",
+        "paragraphs": [
+          "Alguns destes fornecedores situam-se fora do seu país ou da União Europeia. As transferências estão cobertas pelos seus compromissos contratuais, nomeadamente as cláusulas contratuais-tipo da Comissão Europeia."
+        ],
+        "items": []
+      },
+      {
+        "id": "retention",
+        "title": "Prazo de conservação",
+        "paragraphs": [],
+        "items": [
+          "Conta, perfil, anúncios, favoritos e mensagens: enquanto a sua conta existir.",
+          "Documentos de verificação: eliminados 90 dias após a decisão da moderação.",
+          "Reservas e pagamentos: guardados durante o prazo exigido pelas obrigações contabilísticas e legais, mesmo após a eliminação da conta."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Os seus direitos",
+        "paragraphs": [
+          "Pode aceder aos seus dados, corrigi-los, eliminá-los, pedir uma cópia, opor-se a um tratamento ou pedir a sua limitação. A maior parte das informações altera-se diretamente no seu perfil.",
+          "Para qualquer outro pedido, escreva para luzticlab@gmail.com. Respondemos no prazo de 30 dias. Pode também contactar a autoridade de proteção de dados do seu país."
+        ],
+        "items": []
+      },
+      {
+        "id": "delete-account",
+        "title": "Eliminar a sua conta",
+        "paragraphs": [
+          "Pode eliminar a sua conta a qualquer momento na aplicação (separador Perfil) ou no site (menu da sua conta), ou escrevendo para luzticlab@gmail.com.",
+          "A eliminação apaga o seu perfil, anúncios, fotos, favoritos e documentos. Apenas são guardados os dados de reserva e pagamento exigidos por lei."
+        ],
+        "items": []
+      },
+      {
+        "id": "security",
+        "title": "Segurança",
+        "paragraphs": [
+          "As comunicações são cifradas (HTTPS). O acesso aos dados é restringido por regras aplicadas diretamente na base de dados: cada membro só lê o que lhe diz respeito. Os documentos de verificação são guardados num espaço privado."
+        ],
+        "items": []
+      },
+      {
+        "id": "minors",
+        "title": "Idade mínima",
+        "paragraphs": [
+          "A VacationHub está reservada a pessoas com 18 anos ou mais."
+        ],
+        "items": []
+      },
+      {
+        "id": "changes",
+        "title": "Alterações",
+        "paragraphs": [
+          "Podemos atualizar esta política. A data da última atualização figura no topo da página; informá-lo-emos de qualquer alteração importante."
+        ],
+        "items": []
+      }
+    ]
   }
 }

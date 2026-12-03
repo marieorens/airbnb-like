@@ -31,7 +31,8 @@
     },
     "verifyAccount": "Vérifier mon compte",
     "currency": "Devise d’affichage des prix",
-    "currencyListing": "Devise ¤"
+    "currencyListing": "Devise ¤",
+    "privacy": "Confidentialité"
   },
   "common": {
     "close": "Fermer",
@@ -471,7 +472,10 @@
       "citiesWithListings": "Villes avec des biens",
       "otherCities": "Autres villes",
       "citiesLoading": "Chargement des villes…",
-      "cityCount": "{count, plural, one {# bien} other {# biens}}"
+      "cityCount": "{count, plural, one {# bien} other {# biens}}",
+      "country": "Pays",
+      "allCountries": "Tous les pays",
+      "chooseCountryFirst": "Choisissez d’abord un pays"
     },
     "alternatives": {
       "title": "Aucun résultat exact pour votre recherche",
@@ -811,5 +815,143 @@
       "wrong_document": "Un document ne correspond pas à celui demandé.",
       "company_mismatch": "Les documents ne correspondent pas à l’agence déclarée."
     }
+  },
+  "privacy": {
+    "metaTitle": "Politique de confidentialité — VacationHub",
+    "title": "Politique de confidentialité",
+    "updated": "Dernière mise à jour : 3 décembre 2026",
+    "intro": "Cette politique explique quelles données personnelles VacationHub collecte, pourquoi, avec qui elles sont partagées et comment exercer vos droits. Elle s'applique au site et aux applications mobiles VacationHub.",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "Qui sommes-nous",
+        "paragraphs": [
+          "VacationHub est édité par LUZTICLAB, responsable du traitement de vos données.",
+          "Pour toute question sur vos données : luzticlab@gmail.com."
+        ],
+        "items": []
+      },
+      {
+        "id": "data",
+        "title": "Les données que nous collectons",
+        "paragraphs": [],
+        "items": [
+          "Compte : adresse email, mot de passe (géré par notre prestataire d'authentification, jamais stocké en clair), nom, type de compte (particulier ou agence) et nom de l'agence. Avec la connexion Google : votre nom, votre email et votre photo Google.",
+          "Profil : téléphone, numéro WhatsApp, pays et ville de résidence, pays d'origine, objectifs du compte, moyen de contact préféré, présentation, photo, langue et devise préférées.",
+          "Vérification du compte : pièce d'identité ou passeport ; pour une agence, RCCM, IFU et pièce d'identité du gérant. Ces documents sont rangés dans un espace privé et ne sont consultés que par notre équipe de modération.",
+          "Annonces : titre, description, photos, panoramas 360°, prix, adresse et position sur la carte.",
+          "Réservations et paiements : dates, nombre de nuits, montants et statut. Les données de carte bancaire ou de mobile money sont saisies directement chez Stripe ou Kkiapay : nous ne les voyons pas et ne les conservons pas.",
+          "Messagerie : les messages que vous échangez avec les autres membres.",
+          "Favoris et préférences : annonces enregistrées, thème, langue et devise.",
+          "Mesure d'audience : sur le site uniquement, Google Analytics enregistre les pages vues, le type d'appareil et une adresse IP. L'application mobile ne contient ni outil de mesure d'audience ni publicité."
+        ]
+      },
+      {
+        "id": "permissions",
+        "title": "Autorisations de l'application",
+        "paragraphs": [],
+        "items": [
+          "Localisation : utilisée seulement quand vous la demandez, par exemple avec « Utiliser ma position » pour placer un bien sur la carte. Jamais en arrière-plan. Votre position n'est enregistrée que comme emplacement du bien que vous publiez.",
+          "Photos et appareil photo : uniquement pour les images que vous choisissez d'envoyer (photos d'annonce, photo de profil, documents de vérification)."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "Pourquoi nous les utilisons",
+        "paragraphs": [],
+        "items": [
+          "Fournir le service : créer votre compte, publier vos annonces, gérer vos réservations et votre messagerie (exécution du contrat).",
+          "Vérifier les comptes et lutter contre la fraude avant toute publication (intérêt légitime et sécurité des membres).",
+          "Encaisser les paiements et tenir la comptabilité (exécution du contrat et obligations légales).",
+          "Vous envoyer les emails liés à votre compte : code de confirmation, nouveau message, décision de vérification.",
+          "Traduire automatiquement les titres et descriptions d'annonces dans les langues du site.",
+          "Mesurer l'audience du site pour l'améliorer (intérêt légitime)."
+        ]
+      },
+      {
+        "id": "public",
+        "title": "Ce qui est visible par les autres membres",
+        "paragraphs": [
+          "Vos annonces publiées (titre, description, photos, prix, ville et pays) et votre profil public : nom, photo, type de compte, nom de l'agence et badge « vérifié ».",
+          "Votre téléphone, votre email et vos documents ne sont jamais affichés. Pour un séjour, seule une zone d'environ 500 m est montrée ; l'adresse exacte n'est communiquée qu'aux voyageurs dont la réservation est confirmée."
+        ],
+        "items": []
+      },
+      {
+        "id": "processors",
+        "title": "Nos prestataires",
+        "paragraphs": [
+          "Nous ne vendons pas vos données et ne les utilisons pas à des fins publicitaires. Elles sont traitées, pour notre compte uniquement, par :"
+        ],
+        "items": [
+          "Supabase : base de données, authentification et stockage des fichiers.",
+          "Vercel : hébergement du site.",
+          "Stripe et Kkiapay : paiements.",
+          "Google : connexion avec Google, envoi des emails (Gmail) et mesure d'audience du site (Google Analytics).",
+          "DeepL : traduction du titre et de la description des annonces.",
+          "OpenStreetMap, Apple et Google : affichage des cartes et conversion d'une position en adresse."
+        ]
+      },
+      {
+        "id": "transfers",
+        "title": "Transferts hors de votre pays",
+        "paragraphs": [
+          "Certains de ces prestataires sont situés hors de votre pays ou de l'Union européenne. Les transferts sont encadrés par leurs engagements contractuels, notamment les clauses contractuelles types de la Commission européenne."
+        ],
+        "items": []
+      },
+      {
+        "id": "retention",
+        "title": "Durée de conservation",
+        "paragraphs": [],
+        "items": [
+          "Compte, profil, annonces, favoris et messages : tant que votre compte existe.",
+          "Documents de vérification : supprimés 90 jours après la décision de la modération.",
+          "Réservations et paiements : conservés le temps imposé par les obligations comptables et légales, même après la suppression du compte."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Vos droits",
+        "paragraphs": [
+          "Vous pouvez accéder à vos données, les corriger, les supprimer, en demander une copie, vous opposer à un traitement ou en demander la limitation. La plupart des informations se modifient directement depuis votre profil.",
+          "Pour toute autre demande, écrivez à luzticlab@gmail.com. Nous répondons sous 30 jours. Vous pouvez aussi saisir l'autorité de protection des données de votre pays."
+        ],
+        "items": []
+      },
+      {
+        "id": "delete-account",
+        "title": "Supprimer votre compte",
+        "paragraphs": [
+          "Vous pouvez supprimer votre compte à tout moment depuis l'application (onglet Profil) ou sur le site (menu de votre compte), ou en écrivant à luzticlab@gmail.com.",
+          "La suppression efface votre profil, vos annonces, vos photos, vos favoris et vos documents. Seules les données de réservation et de paiement exigées par la loi sont conservées."
+        ],
+        "items": []
+      },
+      {
+        "id": "security",
+        "title": "Sécurité",
+        "paragraphs": [
+          "Les échanges sont chiffrés (HTTPS). L'accès aux données est restreint par des règles appliquées directement dans la base : chaque membre ne lit que ce qui le concerne. Les documents de vérification sont stockés dans un espace privé."
+        ],
+        "items": []
+      },
+      {
+        "id": "minors",
+        "title": "Âge minimum",
+        "paragraphs": [
+          "VacationHub est réservé aux personnes âgées d'au moins 18 ans."
+        ],
+        "items": []
+      },
+      {
+        "id": "changes",
+        "title": "Modifications",
+        "paragraphs": [
+          "Nous pouvons mettre à jour cette politique. La date de dernière mise à jour figure en haut de la page ; en cas de changement important, nous vous en informerons."
+        ],
+        "items": []
+      }
+    ]
   }
 }

@@ -17,7 +17,6 @@ const preservedKeys = [
   "transactionType",
   "assetType",
   "category",
-  "country",
   "region",
   "startDate",
   "endDate",
@@ -93,14 +92,12 @@ const AdvancedFilters = async ({ searchParams = {} }: AdvancedFiltersProps) => {
       </p>
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
-        {searchParams.country ? (
-          <CityField
-            country={searchParams.country}
-            value={searchParams.city}
-            labelClassName={fieldLabel}
-            controlClassName={fieldControl}
-          />
-        ) : null}
+        <CityField
+          country={searchParams.country}
+          value={searchParams.city}
+          labelClassName={fieldLabel}
+          controlClassName={fieldControl}
+        />
         <label className="block">
           <span className={fieldLabel}>{t("currency")}</span>
           <select

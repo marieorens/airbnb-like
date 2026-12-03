@@ -31,7 +31,8 @@
     },
     "verifyAccount": "Verify my account",
     "currency": "Price display currency",
-    "currencyListing": "Currency ¤"
+    "currencyListing": "Currency ¤",
+    "privacy": "Privacy"
   },
   "common": {
     "close": "Close",
@@ -471,7 +472,10 @@
       "citiesWithListings": "Cities with listings",
       "otherCities": "Other cities",
       "citiesLoading": "Loading cities…",
-      "cityCount": "{count, plural, one {# listing} other {# listings}}"
+      "cityCount": "{count, plural, one {# listing} other {# listings}}",
+      "country": "Country",
+      "allCountries": "All countries",
+      "chooseCountryFirst": "Choose a country first"
     },
     "alternatives": {
       "title": "No exact results for your search",
@@ -811,5 +815,143 @@
       "wrong_document": "A document isn’t the one requested.",
       "company_mismatch": "The documents don’t match the agency you declared."
     }
+  },
+  "privacy": {
+    "metaTitle": "Privacy policy — VacationHub",
+    "title": "Privacy policy",
+    "updated": "Last updated: December 3, 2026",
+    "intro": "This policy explains what personal data VacationHub collects, why, who it is shared with and how to exercise your rights. It applies to the VacationHub website and mobile apps.",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "Who we are",
+        "paragraphs": [
+          "VacationHub is published by LUZTICLAB, the controller of your data.",
+          "For any question about your data: luzticlab@gmail.com."
+        ],
+        "items": []
+      },
+      {
+        "id": "data",
+        "title": "Data we collect",
+        "paragraphs": [],
+        "items": [
+          "Account: email address, password (handled by our authentication provider, never stored in plain text), name, account type (individual or agency) and agency name. With Google sign-in: your Google name, email and photo.",
+          "Profile: phone, WhatsApp number, country and city of residence, country of origin, account goals, preferred contact method, bio, photo, preferred language and currency.",
+          "Account verification: ID card or passport; for an agency, RCCM, IFU and the manager's ID. These documents are kept in a private space and are only viewed by our moderation team.",
+          "Listings: title, description, photos, 360° panoramas, price, address and map position.",
+          "Bookings and payments: dates, number of nights, amounts and status. Card or mobile money details are entered directly with Stripe or Kkiapay: we never see or store them.",
+          "Messaging: the messages you exchange with other members.",
+          "Favorites and preferences: saved listings, theme, language and currency.",
+          "Analytics: on the website only, Google Analytics records pages viewed, device type and an IP address. The mobile app contains no analytics and no advertising."
+        ]
+      },
+      {
+        "id": "permissions",
+        "title": "App permissions",
+        "paragraphs": [],
+        "items": [
+          "Location: used only when you ask for it, for example with “Use my location” to place a property on the map. Never in the background. Your position is only saved as the location of the property you publish.",
+          "Photos and camera: only for the images you choose to send (listing photos, profile photo, verification documents)."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "Why we use it",
+        "paragraphs": [],
+        "items": [
+          "To provide the service: create your account, publish your listings, manage your bookings and messages (performance of a contract).",
+          "To verify accounts and prevent fraud before anything is published (legitimate interest and member safety).",
+          "To collect payments and keep accounts (performance of a contract and legal obligations).",
+          "To send you account-related emails: confirmation code, new message, verification decision.",
+          "To automatically translate listing titles and descriptions into the site's languages.",
+          "To measure website traffic and improve it (legitimate interest)."
+        ]
+      },
+      {
+        "id": "public",
+        "title": "What other members can see",
+        "paragraphs": [
+          "Your published listings (title, description, photos, price, city and country) and your public profile: name, photo, account type, agency name and “verified” badge.",
+          "Your phone, email and documents are never shown. For a stay, only an area of about 500 m is shown; the exact address is only shared with guests whose booking is confirmed."
+        ],
+        "items": []
+      },
+      {
+        "id": "processors",
+        "title": "Our service providers",
+        "paragraphs": [
+          "We do not sell your data and do not use it for advertising. It is processed, on our behalf only, by:"
+        ],
+        "items": [
+          "Supabase: database, authentication and file storage.",
+          "Vercel: website hosting.",
+          "Stripe and Kkiapay: payments.",
+          "Google: Google sign-in, sending emails (Gmail) and website analytics (Google Analytics).",
+          "DeepL: translation of listing titles and descriptions.",
+          "OpenStreetMap, Apple and Google: map display and turning a position into an address."
+        ]
+      },
+      {
+        "id": "transfers",
+        "title": "Transfers outside your country",
+        "paragraphs": [
+          "Some of these providers are located outside your country or the European Union. Transfers are covered by their contractual commitments, including the European Commission's standard contractual clauses."
+        ],
+        "items": []
+      },
+      {
+        "id": "retention",
+        "title": "How long we keep it",
+        "paragraphs": [],
+        "items": [
+          "Account, profile, listings, favorites and messages: as long as your account exists.",
+          "Verification documents: deleted 90 days after the moderation decision.",
+          "Bookings and payments: kept for the period required by accounting and legal obligations, even after the account is deleted."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Your rights",
+        "paragraphs": [
+          "You can access, correct and delete your data, request a copy, object to processing or ask for it to be restricted. Most information can be changed directly from your profile.",
+          "For any other request, write to luzticlab@gmail.com. We reply within 30 days. You can also contact the data protection authority of your country."
+        ],
+        "items": []
+      },
+      {
+        "id": "delete-account",
+        "title": "Deleting your account",
+        "paragraphs": [
+          "You can delete your account at any time from the app (Profile tab) or on the website (your account menu), or by writing to luzticlab@gmail.com.",
+          "Deletion erases your profile, listings, photos, favorites and documents. Only the booking and payment data required by law is kept."
+        ],
+        "items": []
+      },
+      {
+        "id": "security",
+        "title": "Security",
+        "paragraphs": [
+          "Connections are encrypted (HTTPS). Access to data is restricted by rules enforced directly in the database: each member can only read what concerns them. Verification documents are stored in a private space."
+        ],
+        "items": []
+      },
+      {
+        "id": "minors",
+        "title": "Minimum age",
+        "paragraphs": [
+          "VacationHub is reserved for people aged 18 or over."
+        ],
+        "items": []
+      },
+      {
+        "id": "changes",
+        "title": "Changes",
+        "paragraphs": [
+          "We may update this policy. The last update date is shown at the top of the page; we will let you know of any significant change."
+        ],
+        "items": []
+      }
+    ]
   }
 }
