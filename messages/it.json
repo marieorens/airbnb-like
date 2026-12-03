@@ -32,7 +32,8 @@
     "verifyAccount": "Verifica il mio account",
     "currency": "Valuta dei prezzi",
     "currencyListing": "Valuta ¤",
-    "privacy": "Privacy"
+    "privacy": "Privacy",
+    "deleteAccount": "Elimina il mio account"
   },
   "common": {
     "close": "Chiudi",
@@ -632,7 +633,9 @@
     "delete": "Elimina",
     "deleteConfirm": "Eliminare questo messaggio? Sarà sostituito da «Messaggio eliminato» per entrambi.",
     "deleteFailed": "Impossibile eliminare. Riprova.",
-    "sending": "Invio in corso…"
+    "sending": "Invio in corso…",
+    "deletedMember": "Membro eliminato",
+    "partyDeleted": "Questo membro ha eliminato il suo account. Non puoi più scrivergli."
   },
   "profile": {
     "signInRequired": "Accesso richiesto",
@@ -820,14 +823,14 @@
     "metaTitle": "Informativa sulla privacy — VacationHub",
     "title": "Informativa sulla privacy",
     "updated": "Ultimo aggiornamento: 3 dicembre 2026",
-    "intro": "Questa informativa spiega quali dati personali raccoglie VacationHub, perché, con chi vengono condivisi e come esercitare i propri diritti. Si applica al sito e alle app mobili di VacationHub.",
+    "intro": "Questa informativa spiega quali dati personali raccoglie VacationHub, perché, con chi vengono condivisi e come esercitare i tuoi diritti. Si applica al sito e alle app mobili di VacationHub.",
     "sections": [
       {
         "id": "controller",
         "title": "Chi siamo",
         "paragraphs": [
-          "VacationHub è pubblicato da LUZTICLAB, titolare del trattamento dei suoi dati.",
-          "Per qualsiasi domanda sui suoi dati: luzticlab@gmail.com."
+          "VacationHub è pubblicato da LUZTICLAB, titolare del trattamento dei tuoi dati.",
+          "Per qualsiasi domanda sui tuoi dati: luzticlab@gmail.com."
         ],
         "items": []
       },
@@ -836,12 +839,12 @@
         "title": "Dati che raccogliamo",
         "paragraphs": [],
         "items": [
-          "Account: indirizzo email, password (gestita dal nostro fornitore di autenticazione, mai conservata in chiaro), nome, tipo di account (privato o agenzia) e nome dell'agenzia. Con l'accesso Google: nome, email e foto del suo account Google.",
+          "Account: indirizzo email, password (gestita dal nostro fornitore di autenticazione, mai conservata in chiaro), nome, tipo di account (privato o agenzia) e nome dell'agenzia. Con l'accesso Google: nome, email e foto del tuo account Google.",
           "Profilo: telefono, numero WhatsApp, paese e città di residenza, paese di origine, obiettivi dell'account, mezzo di contatto preferito, presentazione, foto, lingua e valuta preferite.",
           "Verifica dell'account: documento d'identità o passaporto; per un'agenzia, RCCM, IFU e documento d'identità del gestore. Questi documenti sono conservati in uno spazio privato e consultati solo dal nostro team di moderazione.",
           "Annunci: titolo, descrizione, foto, panorami a 360°, prezzo, indirizzo e posizione sulla mappa.",
           "Prenotazioni e pagamenti: date, numero di notti, importi e stato. I dati della carta o del mobile money vengono inseriti direttamente su Stripe o Kkiapay: non li vediamo e non li conserviamo.",
-          "Messaggi: i messaggi che scambia con gli altri membri.",
+          "Messaggi: i messaggi che scambi con gli altri membri.",
           "Preferiti e preferenze: annunci salvati, tema, lingua e valuta.",
           "Misurazione del pubblico: solo sul sito, Google Analytics registra le pagine visitate, il tipo di dispositivo e un indirizzo IP. L'app mobile non contiene strumenti di misurazione né pubblicità."
         ]
@@ -851,8 +854,8 @@
         "title": "Autorizzazioni dell'app",
         "paragraphs": [],
         "items": [
-          "Posizione: usata solo quando lo richiede, ad esempio con «Usa la mia posizione» per collocare un immobile sulla mappa. Mai in background. La sua posizione viene salvata solo come posizione dell'immobile che pubblica.",
-          "Foto e fotocamera: solo per le immagini che sceglie di inviare (foto dell'annuncio, foto del profilo, documenti di verifica)."
+          "Posizione: usata solo quando la richiedi, ad esempio con «Usa la mia posizione» per collocare un immobile sulla mappa. Mai in background. La tua posizione viene salvata solo come posizione dell'immobile che pubblichi.",
+          "Foto e fotocamera: solo per le immagini che scegli di inviare (foto dell'annuncio, foto del profilo, documenti di verifica)."
         ]
       },
       {
@@ -860,10 +863,10 @@
         "title": "Perché li usiamo",
         "paragraphs": [],
         "items": [
-          "Fornire il servizio: creare il suo account, pubblicare i suoi annunci, gestire le prenotazioni e i messaggi (esecuzione del contratto).",
+          "Fornire il servizio: creare il tuo account, pubblicare i tuoi annunci, gestire le prenotazioni e i messaggi (esecuzione del contratto).",
           "Verificare gli account e prevenire le frodi prima di ogni pubblicazione (interesse legittimo e sicurezza dei membri).",
           "Incassare i pagamenti e tenere la contabilità (esecuzione del contratto e obblighi di legge).",
-          "Inviarle le email legate al suo account: codice di conferma, nuovo messaggio, decisione di verifica.",
+          "Inviarti le email legate al tuo account: codice di conferma, nuovo messaggio, decisione di verifica.",
           "Tradurre automaticamente titoli e descrizioni degli annunci nelle lingue del sito.",
           "Misurare il pubblico del sito per migliorarlo (interesse legittimo)."
         ]
@@ -872,8 +875,8 @@
         "id": "public",
         "title": "Cosa vedono gli altri membri",
         "paragraphs": [
-          "I suoi annunci pubblicati (titolo, descrizione, foto, prezzo, città e paese) e il suo profilo pubblico: nome, foto, tipo di account, nome dell'agenzia e badge «verificato».",
-          "Il suo telefono, la sua email e i suoi documenti non vengono mai mostrati. Per un soggiorno viene mostrata solo una zona di circa 500 m; l'indirizzo esatto è comunicato solo ai viaggiatori con prenotazione confermata."
+          "I tuoi annunci pubblicati (titolo, descrizione, foto, prezzo, città e paese) e il tuo profilo pubblico: nome, foto, tipo di account, nome dell'agenzia e badge «verificato».",
+          "Il tuo telefono, la tua email e i tuoi documenti non vengono mai mostrati. Per un soggiorno viene mostrata solo una zona di circa 500 m; l'indirizzo esatto è comunicato solo ai viaggiatori con prenotazione confermata."
         ],
         "items": []
       },
@@ -881,7 +884,7 @@
         "id": "processors",
         "title": "I nostri fornitori",
         "paragraphs": [
-          "Non vendiamo i suoi dati e non li usiamo per pubblicità. Sono trattati, esclusivamente per nostro conto, da:"
+          "Non vendiamo i tuoi dati e non li usiamo per pubblicità. Sono trattati, esclusivamente per nostro conto, da:"
         ],
         "items": [
           "Supabase: database, autenticazione e archiviazione dei file.",
@@ -894,9 +897,9 @@
       },
       {
         "id": "transfers",
-        "title": "Trasferimenti fuori dal suo paese",
+        "title": "Trasferimenti fuori dal tuo paese",
         "paragraphs": [
-          "Alcuni di questi fornitori si trovano fuori dal suo paese o dall'Unione europea. I trasferimenti sono coperti dai loro impegni contrattuali, in particolare dalle clausole contrattuali tipo della Commissione europea."
+          "Alcuni di questi fornitori si trovano fuori dal tuo paese o dall'Unione europea. I trasferimenti sono coperti dai loro impegni contrattuali, in particolare dalle clausole contrattuali tipo della Commissione europea."
         ],
         "items": []
       },
@@ -905,25 +908,25 @@
         "title": "Periodo di conservazione",
         "paragraphs": [],
         "items": [
-          "Account, profilo, annunci, preferiti e messaggi: finché il suo account esiste.",
+          "Account, profilo, annunci, preferiti e messaggi: finché il tuo account esiste.",
           "Documenti di verifica: eliminati 90 giorni dopo la decisione della moderazione.",
           "Prenotazioni e pagamenti: conservati per il periodo richiesto dagli obblighi contabili e di legge, anche dopo l'eliminazione dell'account."
         ]
       },
       {
         "id": "rights",
-        "title": "I suoi diritti",
+        "title": "I tuoi diritti",
         "paragraphs": [
-          "Può accedere ai suoi dati, correggerli, cancellarli, chiederne una copia, opporsi a un trattamento o chiederne la limitazione. La maggior parte delle informazioni si modifica direttamente dal suo profilo.",
-          "Per qualsiasi altra richiesta, scriva a luzticlab@gmail.com. Rispondiamo entro 30 giorni. Può anche rivolgersi all'autorità per la protezione dei dati del suo paese."
+          "Puoi accedere ai tuoi dati, correggerli, cancellarli, chiederne una copia, opporsi a un trattamento o chiederne la limitazione. La maggior parte delle informazioni si modifica direttamente dal tuo profilo.",
+          "Per qualsiasi altra richiesta, scrivi a luzticlab@gmail.com. Rispondiamo entro 30 giorni. Puoi anche rivolgerti all'autorità per la protezione dei dati del tuo paese."
         ],
         "items": []
       },
       {
         "id": "delete-account",
-        "title": "Eliminare il suo account",
+        "title": "Eliminare il tuo account",
         "paragraphs": [
-          "Può eliminare il suo account in qualsiasi momento dall'app (scheda Profilo) o sul sito (menu del suo account), oppure scrivendo a luzticlab@gmail.com.",
+          "Puoi eliminare il tuo account in qualsiasi momento dall'app (scheda Profilo) o sul sito (menu del tuo account), oppure scrivendo a luzticlab@gmail.com.",
           "L'eliminazione cancella profilo, annunci, foto, preferiti e documenti. Vengono conservati solo i dati di prenotazione e pagamento richiesti dalla legge."
         ],
         "items": []
@@ -948,10 +951,33 @@
         "id": "changes",
         "title": "Modifiche",
         "paragraphs": [
-          "Possiamo aggiornare questa informativa. La data dell'ultimo aggiornamento è indicata in cima alla pagina; la informeremo di ogni modifica importante."
+          "Possiamo aggiornare questa informativa. La data dell'ultimo aggiornamento è indicata in cima alla pagina; ti informeremo di ogni modifica importante."
         ],
         "items": []
       }
     ]
+  },
+  "deleteAccount": {
+    "signInRequired": "Accesso richiesto",
+    "signInPrompt": "Accedi per eliminare il tuo account.",
+    "title": "Elimina il mio account",
+    "intro": "L'eliminazione è definitiva: non potrai più accedere con questo account e ciò che viene cancellato non potrà essere recuperato.",
+    "deletedTitle": "Cosa viene eliminato",
+    "deletedText": "Il tuo profilo, i tuoi annunci e le relative foto, i tuoi tour virtuali, i tuoi preferiti e i tuoi documenti di verifica.",
+    "keptTitle": "Cosa viene conservato",
+    "keptText": "Le tue prenotazioni passate e i pagamenti collegati, senza il tuo nome, per lo storico dell'altra parte e i nostri obblighi contabili. I tuoi messaggi restano visibili ai tuoi interlocutori, firmati «Membro eliminato».",
+    "blockedTitle": "Prenotazioni in corso",
+    "blockedText": "Finché c'è una prenotazione in corso o futura, come viaggiatore o come host, l'account non può essere eliminato. Annullala o attendi la fine del soggiorno.",
+    "account": "Account: {email}",
+    "confirm": "Capisco che l'eliminazione del mio account è definitiva.",
+    "submit": "Elimina definitivamente il mio account",
+    "deleting": "Eliminazione…",
+    "errors": {
+      "active_bookings": "Hai una prenotazione in corso o futura. Annullala o attendi la fine del soggiorno prima di eliminare il tuo account.",
+      "admin_account": "Un account amministratore non può essere eliminato qui. Chiedi a un altro amministratore.",
+      "session_expired": "La tua sessione è scaduta. Accedi di nuovo e riprova.",
+      "sign_in": "La tua sessione è scaduta. Accedi di nuovo e riprova.",
+      "server_error": "Eliminazione non riuscita. Riprova tra qualche istante."
+    }
   }
 }

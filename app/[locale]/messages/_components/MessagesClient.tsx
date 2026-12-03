@@ -27,6 +27,12 @@ import {
 import type { Tables } from "@/types/supabase";
 import { Link } from "@/i18n/navigation";
 
+/** Nom affiché de l'interlocuteur ; `id` nul : il a supprimé son compte. */
+const partyName = (
+  party: ConversationSummary["otherParty"],
+  t: (key: "defaultMember" | "deletedMember") => string,
+) => (party.id ? (party.name ?? t("defaultMember")) : t("deletedMember"));
+
 type MessagesClientProps = {
   userId: string;
   initialConversationId?: string;
@@ -79,7 +85,7 @@ function ConversationItem({
       <div className="min-w-0 flex-1">
         <div className="flex items-center gap-2">
           <p className="truncate text-sm font-black text-neutral-950">
-            {conversation.otherParty.name ?? t("defaultMember")}
+            {partyName(conversation.otherParty, t)}
           </p>
           <span className="ml-auto shrink-0 text-[11px] font-medium text-neutral-400">
             {formatMessageTime(conversation.lastMessageAt, locale)}
@@ -244,7 +250,9 @@ export default function MessagesClient({
     () => new Map(messages.map((item) => [item.id, item])),
     [messages],
   );
-  const otherName = active?.otherParty.name ?? t("defaultMember");
+  const otherName = active
+    ? partyName(active.otherParty, t)
+    : t("defaultMember");
 
   /** Auteur et texte d'un message cité. */
   const quoteOf = (message: Message) => ({
@@ -404,7 +412,7 @@ export default function MessagesClient({
           <header className="flex items-center gap-3 border-b border-neutral-200 p-4">
             <div className="min-w-0">
               <p className="truncate text-sm font-black text-neutral-950">
-                {active.otherParty.name ?? t("defaultMember")}
+                {partyName(active.otherParty, t)}
               </p>
               <Link
                 href={`/listings/${active.listingId}`}
@@ -428,7 +436,10 @@ export default function MessagesClient({
             >
               {conversations.map((conversation) => (
                 <option key={conversation.id} value={conversation.id}>
-                  {conversation.otherParty.name ?? t("member")} —{" "}
+                  {conversation.otherParty.id
+                    ? (conversation.otherParty.name ?? t("member"))
+                    : t("deletedMember")}{" "}
+                  —{" "}
                   {localizedTitle(
                     conversation.listingTitle,
                     conversation.listingTranslations,
@@ -561,53 +572,59 @@ export default function MessagesClient({
           <div ref={bottomRef} />
         </div>
 
-        <form onSubmit={onSubmit} className="border-t border-neutral-200 p-3">
-          {replyTo ? (
-            <div className="message-in message-in-theirs mb-2 flex items-center gap-3 rounded-xl border-l-[3px] border-rose-500 bg-neutral-100 px-3 py-2">
-              <div className="min-w-0 flex-1">
-                <p className="truncate text-xs font-black text-rose-600">
-                  {t("replyingTo", { name: quoteOf(replyTo).author })}
-                </p>
-                <p className="truncate text-[13px] text-neutral-500">
-                  {quoteOf(replyTo).text}
-                </p>
+        {active && !active.otherParty.id ? (
+          <p className="border-t border-neutral-200 p-4 text-center text-sm font-semibold text-neutral-500">
+            {t("partyDeleted")}
+          </p>
+        ) : (
+          <form onSubmit={onSubmit} className="border-t border-neutral-200 p-3">
+            {replyTo ? (
+              <div className="message-in message-in-theirs mb-2 flex items-center gap-3 rounded-xl border-l-[3px] border-rose-500 bg-neutral-100 px-3 py-2">
+                <div className="min-w-0 flex-1">
+                  <p className="truncate text-xs font-black text-rose-600">
+                    {t("replyingTo", { name: quoteOf(replyTo).author })}
+                  </p>
+                  <p className="truncate text-[13px] text-neutral-500">
+                    {quoteOf(replyTo).text}
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setReplyTo(null)}
+                  aria-label={t("cancelReply")}
+                  className="flex h-8 w-8 items-center justify-center rounded-full text-neutral-500 hover:bg-neutral-200"
+                >
+                  <FiX size={16} />
+                </button>
               </div>
+            ) : null}
+            <div className="flex items-end gap-2">
+              <textarea
+                ref={inputRef}
+                value={draft}
+                onChange={(event) => setDraft(event.target.value)}
+                onKeyDown={(event) => {
+                  if (event.key === "Enter" && !event.shiftKey) {
+                    event.preventDefault();
+                    onSubmit(event);
+                  }
+                }}
+                rows={1}
+                placeholder={t("placeholder")}
+                aria-label={t("placeholder")}
+                className="max-h-32 min-h-[44px] flex-1 resize-y rounded-xl border border-neutral-300 bg-white px-4 py-2.5 text-sm font-medium text-neutral-900 outline-none transition focus:border-neutral-900"
+              />
               <button
-                type="button"
-                onClick={() => setReplyTo(null)}
-                aria-label={t("cancelReply")}
-                className="flex h-8 w-8 items-center justify-center rounded-full text-neutral-500 hover:bg-neutral-200"
+                type="submit"
+                disabled={!draft.trim()}
+                aria-label={t("send")}
+                className="flex h-11 w-11 items-center justify-center rounded-full bg-rose-500 text-white transition duration-150 hover:bg-rose-600 active:scale-90 disabled:bg-neutral-200 disabled:text-neutral-400"
               >
-                <FiX size={16} />
+                <FiSend size={18} />
               </button>
             </div>
-          ) : null}
-          <div className="flex items-end gap-2">
-            <textarea
-              ref={inputRef}
-              value={draft}
-              onChange={(event) => setDraft(event.target.value)}
-              onKeyDown={(event) => {
-                if (event.key === "Enter" && !event.shiftKey) {
-                  event.preventDefault();
-                  onSubmit(event);
-                }
-              }}
-              rows={1}
-              placeholder={t("placeholder")}
-              aria-label={t("placeholder")}
-              className="max-h-32 min-h-[44px] flex-1 resize-y rounded-xl border border-neutral-300 bg-white px-4 py-2.5 text-sm font-medium text-neutral-900 outline-none transition focus:border-neutral-900"
-            />
-            <button
-              type="submit"
-              disabled={!draft.trim()}
-              aria-label={t("send")}
-              className="flex h-11 w-11 items-center justify-center rounded-full bg-rose-500 text-white transition duration-150 hover:bg-rose-600 active:scale-90 disabled:bg-neutral-200 disabled:text-neutral-400"
-            >
-              <FiSend size={18} />
-            </button>
-          </div>
-        </form>
+          </form>
+        )}
 
         {send.isError ? (
           <p className="px-4 pb-3 text-xs font-bold text-rose-600">

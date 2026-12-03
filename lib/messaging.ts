@@ -17,7 +17,8 @@ const CONVERSATION_SELECT = `
 export type Message = {
   id: string;
   conversationId: string;
-  senderId: string;
+  /** Nul quand l'auteur a supprimé son compte. */
+  senderId: string | null;
   /** Vide quand le message a été supprimé. */
   body: string;
   /** Message cité par celui-ci (réponse précise), du même fil. */
@@ -38,7 +39,8 @@ export type ConversationSummary = {
   listingTitle: string;
   listingTranslations: ListingTranslations | null;
   listingImageUrl: string | null;
-  otherParty: { id: string; name: string | null; avatarUrl: string | null };
+  /** `id` nul : l'interlocuteur a supprimé son compte, le fil est en lecture seule. */
+  otherParty: { id: string | null; name: string | null; avatarUrl: string | null };
   lastMessageAt: string;
   lastMessagePreview: string | null;
   lastMessageFromMe: boolean;
@@ -105,7 +107,11 @@ export async function fetchConversations(
   // L'interlocuteur se lit dans la vue `public_profiles` : `profiles` est privé
   // (migration 202611190001).
   const participantIds = Array.from(
-    new Set(rows.flatMap((row) => [row.guest_id, row.host_id])),
+    new Set(
+      rows
+        .flatMap((row) => [row.guest_id, row.host_id])
+        .filter((id): id is string => Boolean(id)),
+    ),
   );
   const { data: people } = participantIds.length
     ? await supabase
@@ -132,7 +138,7 @@ export async function fetchConversations(
   const lastByConversation = new Map<
     string,
     {
-      sender_id: string;
+      sender_id: string | null;
       body: string;
       deleted_at: string | null;
       created_at: string;
@@ -146,7 +152,8 @@ export async function fetchConversations(
 
   return rows.map((row) => {
     const isHost = row.host_id === userId;
-    const otherProfile = profileById.get(isHost ? row.guest_id : row.host_id);
+    const otherId = isHost ? row.guest_id : row.host_id;
+    const otherProfile = otherId ? profileById.get(otherId) : undefined;
     const lastReadAt = isHost ? row.host_last_read_at : row.guest_last_read_at;
     const last = lastByConversation.get(row.id);
 
@@ -162,7 +169,7 @@ export async function fetchConversations(
       listingTranslations: parseTranslations(row.listings?.translations),
       listingImageUrl: rawUrl ? normalizeStorageUrl(rawUrl) : null,
       otherParty: {
-        id: isHost ? row.guest_id : row.host_id,
+        id: otherId,
         name: otherProfile?.full_name ?? null,
         avatarUrl: otherProfile?.avatar_url ?? null,
       },

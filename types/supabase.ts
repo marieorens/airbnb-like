@@ -285,9 +285,9 @@ export type Database = {
       bookings: {
         Row: {
           id: string;
-          listing_id: string;
-          guest_id: string;
-          host_id: string;
+          listing_id: string | null;
+          guest_id: string | null;
+          host_id: string | null;
           check_in: string;
           check_out: string;
           night_count: number;
@@ -305,9 +305,9 @@ export type Database = {
         };
         Insert: {
           id?: string;
-          listing_id: string;
-          guest_id: string;
-          host_id: string;
+          listing_id?: string | null;
+          guest_id?: string | null;
+          host_id?: string | null;
           check_in: string;
           check_out: string;
           night_count: number;
@@ -346,7 +346,7 @@ export type Database = {
         Row: {
           id: string;
           booking_id: string | null;
-          user_id: string;
+          user_id: string | null;
           stripe_checkout_session_id: string | null;
           stripe_payment_intent_id: string | null;
           provider: string;
@@ -360,7 +360,7 @@ export type Database = {
         Insert: {
           id?: string;
           booking_id?: string | null;
-          user_id: string;
+          user_id?: string | null;
           stripe_checkout_session_id?: string | null;
           stripe_payment_intent_id?: string | null;
           provider?: string;
@@ -408,8 +408,8 @@ export type Database = {
         Row: {
           id: string;
           listing_id: string;
-          guest_id: string;
-          host_id: string;
+          guest_id: string | null;
+          host_id: string | null;
           last_message_at: string;
           guest_last_read_at: string | null;
           host_last_read_at: string | null;
@@ -419,8 +419,8 @@ export type Database = {
         Insert: {
           id?: string;
           listing_id: string;
-          guest_id: string;
-          host_id: string;
+          guest_id?: string | null;
+          host_id?: string | null;
           last_message_at?: string;
           guest_last_read_at?: string | null;
           host_last_read_at?: string | null;
@@ -434,7 +434,7 @@ export type Database = {
         Row: {
           id: string;
           conversation_id: string;
-          sender_id: string;
+          sender_id: string | null;
           body: string;
           reply_to_id: string | null;
           deleted_at: string | null;
@@ -443,7 +443,7 @@ export type Database = {
         Insert: {
           id?: string;
           conversation_id: string;
-          sender_id: string;
+          sender_id?: string | null;
           body: string;
           reply_to_id?: string | null;
           deleted_at?: string | null;

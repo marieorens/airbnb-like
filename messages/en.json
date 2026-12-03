@@ -32,7 +32,8 @@
     "verifyAccount": "Verify my account",
     "currency": "Price display currency",
     "currencyListing": "Currency ¤",
-    "privacy": "Privacy"
+    "privacy": "Privacy",
+    "deleteAccount": "Delete my account"
   },
   "common": {
     "close": "Close",
@@ -632,7 +633,9 @@
     "delete": "Delete",
     "deleteConfirm": "Delete this message? It will be replaced by “Message deleted” for both of you.",
     "deleteFailed": "Could not delete. Please try again.",
-    "sending": "Sending…"
+    "sending": "Sending…",
+    "deletedMember": "Deleted member",
+    "partyDeleted": "This member deleted their account. You can no longer write to them."
   },
   "profile": {
     "signInRequired": "Login required",
@@ -953,5 +956,28 @@
         "items": []
       }
     ]
+  },
+  "deleteAccount": {
+    "signInRequired": "Sign-in required",
+    "signInPrompt": "Sign in to delete your account.",
+    "title": "Delete my account",
+    "intro": "Deletion is permanent: you will no longer be able to sign in with this account, and what is erased cannot be recovered.",
+    "deletedTitle": "What is deleted",
+    "deletedText": "Your profile, your listings and their photos, your virtual tours, your favorites and your verification documents.",
+    "keptTitle": "What is kept",
+    "keptText": "Your past bookings and related payments, without your name, for the other party's history and our accounting obligations. Your messages stay visible to the people you talked to, signed “Deleted member”.",
+    "blockedTitle": "Ongoing bookings",
+    "blockedText": "While a booking is ongoing or upcoming, as a guest or as a host, the account cannot be deleted. Cancel it or wait until the stay is over.",
+    "account": "Account: {email}",
+    "confirm": "I understand that deleting my account is permanent.",
+    "submit": "Permanently delete my account",
+    "deleting": "Deleting…",
+    "errors": {
+      "active_bookings": "You have an ongoing or upcoming booking. Cancel it or wait until the stay is over before deleting your account.",
+      "admin_account": "An administrator account cannot be deleted here. Ask another administrator.",
+      "session_expired": "Your session has expired. Sign in again and retry.",
+      "sign_in": "Your session has expired. Sign in again and retry.",
+      "server_error": "Deletion failed. Please try again in a moment."
+    }
   }
 }

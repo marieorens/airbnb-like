@@ -32,7 +32,8 @@
     "verifyAccount": "Verificar a minha conta",
     "currency": "Moeda dos preços",
     "currencyListing": "Moeda ¤",
-    "privacy": "Privacidade"
+    "privacy": "Privacidade",
+    "deleteAccount": "Eliminar a minha conta"
   },
   "common": {
     "close": "Fechar",
@@ -632,7 +633,9 @@
     "delete": "Eliminar",
     "deleteConfirm": "Eliminar esta mensagem? Será substituída por «Mensagem eliminada» para ambos.",
     "deleteFailed": "Não foi possível eliminar. Tente novamente.",
-    "sending": "A enviar…"
+    "sending": "A enviar…",
+    "deletedMember": "Membro eliminado",
+    "partyDeleted": "Este membro eliminou a conta. Já não lhe pode escrever."
   },
   "profile": {
     "signInRequired": "Sessão necessária",
@@ -953,5 +956,28 @@
         "items": []
       }
     ]
+  },
+  "deleteAccount": {
+    "signInRequired": "Sessão necessária",
+    "signInPrompt": "Inicie sessão para eliminar a sua conta.",
+    "title": "Eliminar a minha conta",
+    "intro": "A eliminação é definitiva: deixará de poder iniciar sessão com esta conta e o que for apagado não poderá ser recuperado.",
+    "deletedTitle": "O que é eliminado",
+    "deletedText": "O seu perfil, os seus anúncios e respetivas fotos, as suas visitas virtuais, os seus favoritos e os seus documentos de verificação.",
+    "keptTitle": "O que é conservado",
+    "keptText": "As suas reservas passadas e os pagamentos associados, sem o seu nome, para o histórico da outra parte e as nossas obrigações contabilísticas. As suas mensagens continuam visíveis para os seus interlocutores, assinadas «Membro eliminado».",
+    "blockedTitle": "Reservas em curso",
+    "blockedText": "Enquanto houver uma reserva em curso ou futura, como viajante ou como anfitrião, a conta não pode ser eliminada. Cancele-a ou aguarde o fim da estadia.",
+    "account": "Conta: {email}",
+    "confirm": "Compreendo que a eliminação da minha conta é definitiva.",
+    "submit": "Eliminar definitivamente a minha conta",
+    "deleting": "A eliminar…",
+    "errors": {
+      "active_bookings": "Tem uma reserva em curso ou futura. Cancele-a ou aguarde o fim da estadia antes de eliminar a sua conta.",
+      "admin_account": "Uma conta de administrador não pode ser eliminada aqui. Peça a outro administrador.",
+      "session_expired": "A sua sessão expirou. Inicie sessão novamente e tente outra vez.",
+      "sign_in": "A sua sessão expirou. Inicie sessão novamente e tente outra vez.",
+      "server_error": "Não foi possível eliminar a conta. Tente novamente dentro de momentos."
+    }
   }
 }

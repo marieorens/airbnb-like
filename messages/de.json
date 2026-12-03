@@ -32,7 +32,8 @@
     "verifyAccount": "Mein Konto verifizieren",
     "currency": "Währung der Preise",
     "currencyListing": "Währung ¤",
-    "privacy": "Datenschutz"
+    "privacy": "Datenschutz",
+    "deleteAccount": "Mein Konto löschen"
   },
   "common": {
     "close": "Schließen",
@@ -632,7 +633,9 @@
     "delete": "Löschen",
     "deleteConfirm": "Diese Nachricht löschen? Sie wird für Sie beide durch „Nachricht gelöscht“ ersetzt.",
     "deleteFailed": "Löschen nicht möglich. Bitte erneut versuchen.",
-    "sending": "Wird gesendet…"
+    "sending": "Wird gesendet…",
+    "deletedMember": "Gelöschtes Mitglied",
+    "partyDeleted": "Dieses Mitglied hat sein Konto gelöscht. Sie können ihm nicht mehr schreiben."
   },
   "profile": {
     "signInRequired": "Anmeldung erforderlich",
@@ -953,5 +956,28 @@
         "items": []
       }
     ]
+  },
+  "deleteAccount": {
+    "signInRequired": "Anmeldung erforderlich",
+    "signInPrompt": "Melden Sie sich an, um Ihr Konto zu löschen.",
+    "title": "Mein Konto löschen",
+    "intro": "Die Löschung ist endgültig: Sie können sich mit diesem Konto nicht mehr anmelden, und gelöschte Daten lassen sich nicht wiederherstellen.",
+    "deletedTitle": "Was gelöscht wird",
+    "deletedText": "Ihr Profil, Ihre Inserate und deren Fotos, Ihre virtuellen Rundgänge, Ihre Favoriten und Ihre Verifizierungsdokumente.",
+    "keptTitle": "Was erhalten bleibt",
+    "keptText": "Ihre vergangenen Buchungen und die zugehörigen Zahlungen, ohne Ihren Namen, für den Verlauf der anderen Partei und unsere Buchhaltungspflichten. Ihre Nachrichten bleiben für Ihre Gesprächspartner sichtbar, gekennzeichnet als „Gelöschtes Mitglied“.",
+    "blockedTitle": "Laufende Buchungen",
+    "blockedText": "Solange eine Buchung läuft oder bevorsteht, als Gast oder als Gastgeber, kann das Konto nicht gelöscht werden. Stornieren Sie sie oder warten Sie das Ende des Aufenthalts ab.",
+    "account": "Konto: {email}",
+    "confirm": "Ich verstehe, dass die Löschung meines Kontos endgültig ist.",
+    "submit": "Mein Konto endgültig löschen",
+    "deleting": "Wird gelöscht…",
+    "errors": {
+      "active_bookings": "Sie haben eine laufende oder bevorstehende Buchung. Stornieren Sie sie oder warten Sie das Ende des Aufenthalts ab, bevor Sie Ihr Konto löschen.",
+      "admin_account": "Ein Administratorkonto kann hier nicht gelöscht werden. Wenden Sie sich an einen anderen Administrator.",
+      "session_expired": "Ihre Sitzung ist abgelaufen. Melden Sie sich erneut an und versuchen Sie es noch einmal.",
+      "sign_in": "Ihre Sitzung ist abgelaufen. Melden Sie sich erneut an und versuchen Sie es noch einmal.",
+      "server_error": "Die Löschung ist fehlgeschlagen. Versuchen Sie es gleich noch einmal."
+    }
   }
 }

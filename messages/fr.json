@@ -32,7 +32,8 @@
     "verifyAccount": "Vérifier mon compte",
     "currency": "Devise d’affichage des prix",
     "currencyListing": "Devise ¤",
-    "privacy": "Confidentialité"
+    "privacy": "Confidentialité",
+    "deleteAccount": "Supprimer mon compte"
   },
   "common": {
     "close": "Fermer",
@@ -632,7 +633,9 @@
     "delete": "Supprimer",
     "deleteConfirm": "Supprimer ce message ? Il sera remplacé par « Message supprimé » pour vous deux.",
     "deleteFailed": "Suppression impossible. Réessayez.",
-    "sending": "Envoi…"
+    "sending": "Envoi…",
+    "deletedMember": "Membre supprimé",
+    "partyDeleted": "Ce membre a supprimé son compte. Vous ne pouvez plus lui écrire."
   },
   "profile": {
     "signInRequired": "Connexion requise",
@@ -953,5 +956,28 @@
         "items": []
       }
     ]
+  },
+  "deleteAccount": {
+    "signInRequired": "Connexion requise",
+    "signInPrompt": "Connectez-vous pour supprimer votre compte.",
+    "title": "Supprimer mon compte",
+    "intro": "La suppression est définitive : vous ne pourrez plus vous connecter avec ce compte, et ce qui a été effacé ne pourra pas être récupéré.",
+    "deletedTitle": "Ce qui est supprimé",
+    "deletedText": "Votre profil, vos annonces et leurs photos, vos visites virtuelles, vos favoris et vos documents de vérification.",
+    "keptTitle": "Ce qui est conservé",
+    "keptText": "Vos réservations passées et les paiements associés, sans votre nom, pour l'historique de l'autre partie et nos obligations comptables. Vos messages restent visibles par vos interlocuteurs, signés « Membre supprimé ».",
+    "blockedTitle": "Réservations en cours",
+    "blockedText": "Tant qu'une réservation est en cours ou à venir, en tant que voyageur ou en tant qu'hôte, le compte ne peut pas être supprimé. Annulez-la ou attendez la fin du séjour.",
+    "account": "Compte concerné : {email}",
+    "confirm": "Je comprends que la suppression de mon compte est définitive.",
+    "submit": "Supprimer définitivement mon compte",
+    "deleting": "Suppression…",
+    "errors": {
+      "active_bookings": "Vous avez une réservation en cours ou à venir. Annulez-la ou attendez la fin du séjour avant de supprimer votre compte.",
+      "admin_account": "Un compte administrateur ne peut pas être supprimé ici. Demandez à un autre administrateur.",
+      "session_expired": "Votre session a expiré. Reconnectez-vous puis réessayez.",
+      "sign_in": "Votre session a expiré. Reconnectez-vous puis réessayez.",
+      "server_error": "La suppression n'a pas abouti. Réessayez dans quelques instants."
+    }
   }
 }

@@ -117,6 +117,10 @@ const UserMenu: React.FC<UserMenuProps> = ({ user }) => {
                   )}
                   <hr />
                   <MenuItem label={t("privacy")} onClick={() => redirect("/privacy")} />
+                  <MenuItem
+                    label={t("deleteAccount")}
+                    onClick={() => redirect("/account/delete")}
+                  />
                   <MenuItem label={t("signOut")} onClick={handleSignOut} />
                 </>
               ) : (

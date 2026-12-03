@@ -32,7 +32,8 @@
     "verifyAccount": "Verificar mi cuenta",
     "currency": "Moneda de los precios",
     "currencyListing": "Moneda ¤",
-    "privacy": "Privacidad"
+    "privacy": "Privacidad",
+    "deleteAccount": "Eliminar mi cuenta"
   },
   "common": {
     "close": "Cerrar",
@@ -632,7 +633,9 @@
     "delete": "Eliminar",
     "deleteConfirm": "¿Eliminar este mensaje? Se sustituirá por «Mensaje eliminado» para los dos.",
     "deleteFailed": "No se pudo eliminar. Inténtalo de nuevo.",
-    "sending": "Enviando…"
+    "sending": "Enviando…",
+    "deletedMember": "Miembro eliminado",
+    "partyDeleted": "Este miembro eliminó su cuenta. Ya no puede escribirle."
   },
   "profile": {
     "signInRequired": "Es necesario iniciar sesión",
@@ -953,5 +956,28 @@
         "items": []
       }
     ]
+  },
+  "deleteAccount": {
+    "signInRequired": "Inicio de sesión requerido",
+    "signInPrompt": "Inicie sesión para eliminar su cuenta.",
+    "title": "Eliminar mi cuenta",
+    "intro": "La eliminación es definitiva: ya no podrá iniciar sesión con esta cuenta y lo que se borre no podrá recuperarse.",
+    "deletedTitle": "Lo que se elimina",
+    "deletedText": "Su perfil, sus anuncios y sus fotos, sus visitas virtuales, sus favoritos y sus documentos de verificación.",
+    "keptTitle": "Lo que se conserva",
+    "keptText": "Sus reservas pasadas y los pagos asociados, sin su nombre, para el historial de la otra parte y nuestras obligaciones contables. Sus mensajes siguen visibles para sus interlocutores, firmados «Miembro eliminado».",
+    "blockedTitle": "Reservas en curso",
+    "blockedText": "Mientras haya una reserva en curso o próxima, como viajero o como anfitrión, la cuenta no puede eliminarse. Cancélela o espere al final de la estancia.",
+    "account": "Cuenta: {email}",
+    "confirm": "Entiendo que la eliminación de mi cuenta es definitiva.",
+    "submit": "Eliminar definitivamente mi cuenta",
+    "deleting": "Eliminando…",
+    "errors": {
+      "active_bookings": "Tiene una reserva en curso o próxima. Cancélela o espere al final de la estancia antes de eliminar su cuenta.",
+      "admin_account": "Una cuenta de administrador no puede eliminarse aquí. Pídaselo a otro administrador.",
+      "session_expired": "Su sesión ha caducado. Vuelva a iniciar sesión e inténtelo de nuevo.",
+      "sign_in": "Su sesión ha caducado. Vuelva a iniciar sesión e inténtelo de nuevo.",
+      "server_error": "No se pudo eliminar la cuenta. Inténtelo de nuevo en unos instantes."
+    }
   }
 }
